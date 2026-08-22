@@ -1,0 +1,6 @@
+{
+  "name": "Atlantic Quality Painting & Maintenance Services Ltd.",
+  "description": "Premium painting, renovation, and maintenance services for Halifax and Dartmouth, Nova Scotia. Get free estimates and explore our residential and commercial projects.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
